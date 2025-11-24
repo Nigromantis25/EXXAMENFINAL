@@ -36,3 +36,4 @@ Notas:
 - Las imágenes son SVG de placeholder en `public/assets` pensadas para demostración. Reemplaza por fotos reales cuando las tengas.
 - Para producción ejecutar `npm run build`.
 # EXAMENFINAL
+# EXXAMENFINAL
