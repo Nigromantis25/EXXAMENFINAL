@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Universidad privada domingo savio - Gestión de Notas</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="bg-light">
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="assets/logo.svg" alt="Universidad" style="height:36px; margin-right:10px; filter:brightness(0) invert(1)" />
+          <span class="fw-bold">Universidad Privada Domingo Savio</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="/estudiantes">Estudiantes</a></li>
+            <li class="nav-item"><a class="nav-link" href="/materias">Materias</a></li>
+            <li class="nav-item"><a class="nav-link" href="/registrar">Registrar Nota</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            <li class="nav-item d-flex align-items-center">
+              <button id="themeToggle" class="btn btn-sm btn-outline-light me-2">Modo</button>
+              <button id="openLoginBtn" class="btn btn-outline-light btn-sm me-2">Entrar</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <!-- Hero -->
+      <section class="hero position-relative mb-5 p-4 rounded-3 text-white">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <h1 class="display-6 fw-bold">Universidad Privada Domingo Savio</h1>
+            <p class="lead">Plataforma para la gestión de notas, materias y estudiantes. Visualiza calificaciones, registra nuevas notas y consulta promedios de forma segura y ordenada.</p>
+            <div class="mt-3">
+              <a class="btn btn-light btn-lg me-2" href="/estudiantes">Ver Estudiantes</a>
+              <a class="btn btn-outline-light btn-lg" href="/registrar">Registrar Nota</a>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <img src="assets/ai-bg.svg" alt="Fondo académico" class="img-fluid rounded" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Programas / Departamentos -->
+      <section id="programas">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="h4 mb-0">Programas Académicos</h2>
+          <small class="text-muted">Nuestra oferta formativa</small>
+        </div>
+
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Ingeniería de Software</h5>
+                <p class="card-text text-muted small">Formación en desarrollo de software, metodologías ágiles y calidad del software.</p>
+                <div class="mt-auto d-flex justify-content-end">
+                  <a class="btn btn-outline-primary btn-sm me-2" href="/materias">Ver materias</a>
+                  <a class="btn btn-primary btn-sm" href="/registrar">Inscribirse</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Ciencias de la Computación</h5>
+                <p class="card-text text-muted small">Bases teóricas, algoritmos y sistemas inteligentes.</p>
+                <div class="mt-auto d-flex justify-content-end">
+                  <a class="btn btn-outline-primary btn-sm me-2" href="/materias">Ver materias</a>
+                  <a class="btn btn-primary btn-sm" href="/registrar">Inscribirse</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Ingeniería Electrónica</h5>
+                <p class="card-text text-muted small">Electrónica, sistemas embebidos y diseño de hardware.</p>
+                <div class="mt-auto d-flex justify-content-end">
+                  <a class="btn btn-outline-primary btn-sm me-2" href="/materias">Ver materias</a>
+                  <a class="btn btn-primary btn-sm" href="/registrar">Inscribirse</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios académicos y contacto -->
+      <section id="servicios" class="mt-5">
+        <div class="card p-4">
+          <h5>Servicios académicos</h5>
+          <div class="row">
+            <div class="col-md-4">
+              <h6>Registro de notas</h6>
+              <p class="text-muted small">Registro seguro y ordenado de calificaciones por materia.</p>
+            </div>
+            <div class="col-md-4">
+              <h6>Consulta de promedios</h6>
+              <p class="text-muted small">Visualiza el promedio por estudiante y por asignatura.</p>
+            </div>
+            <div class="col-md-4">
+              <h6>Soporte académico</h6>
+              <p class="text-muted small">Asesorías, tutorías y gestión administrativa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="mt-4">
+        <div class="card p-4">
+          <h5>Contacto</h5>
+          <p class="text-muted small mb-0">Correo: administracion@upds.edu — Tel: +591 2 1234567</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top py-3 mt-5">
+      <div class="container d-flex justify-content-between small text-muted">
+        <div>© 2025 Universidad Privada Domingo Savio</div>
+        <div>Diseñado con ❤️ — Plataforma académica</div>
+      </div>
+    </footer>
+    <!-- Modals: Cart, Login/Register, Checkout -->
+    <!-- Login/Register Modal -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="authModalLabel">Entrar / Registrarse</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="nav nav-tabs mb-3" id="authTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab">Entrar</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button" role="tab">Registrarse</button>
+              </li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane fade show active" id="login" role="tabpanel">
+                <form id="loginForm">
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" id="loginEmail" class="form-control" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Contraseña</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                  </div>
+                  <div class="text-end">
+                    <button class="btn btn-primary" type="submit">Entrar</button>
+                  </div>
+                </form>
+              </div>
+              <div class="tab-pane fade" id="register" role="tabpanel">
+                <form id="registerForm">
+                  <div class="mb-3">
+                    <label class="form-label">Nombre completo</label>
+                    <input type="text" id="regName" class="form-control" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" id="regEmail" class="form-control" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Contraseña</label>
+                    <input type="password" id="regPassword" class="form-control" required>
+                  </div>
+                  <div class="text-end">
+                    <button class="btn btn-success" type="submit">Crear cuenta</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

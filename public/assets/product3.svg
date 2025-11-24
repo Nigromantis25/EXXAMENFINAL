@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="p3g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#021024"/>
+      <stop offset="100%" stop-color="#042034"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#p3g)" />
+  <g transform="translate(30,40)">
+    <rect x="0" y="0" width="520" height="160" rx="10" fill="#071426" opacity="0.18" />
+    <g transform="translate(20,20)">
+      <rect x="0" y="0" width="240" height="120" rx="8" fill="#081426" />
+      <g transform="translate(270,10)" fill="#60a5fa" opacity="0.14">
+        <rect x="0" y="0" width="160" height="100" rx="10" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(40,250)" fill="#e6eef8">
+    <text font-family="Inter, Arial" font-size="18">Darckmoon Ultrabook X</text>
+    <text y="22" font-family="Inter, Arial" font-size="13" fill="#9fb7d8">Intel i5 · 8GB · 512GB SSD · Ultra portátil</text>
+  </g>
+</svg>

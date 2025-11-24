@@ -1,0 +1,20 @@
+{
+  "name": "examenfinal-ui",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+     "dev": "vite",
+     // ...existing code...
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "bootstrap": "^5.3.0",
+    "react-bootstrap": "^2.8.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
